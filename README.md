@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm A FULL STACK UI,PYTHON DEVELOPER from INDIA</h1>
 <h3 align="center">A passionate developer from India</h3>
-<img align="right" alt="Coding" width="400" src="https://i.giphy.com/media/qgQUggAC3Pfv74FpH8/giphy.gif">
+<img align="right" alt="Coding" width="400" src=https://www.bing.com/th/id/OGC.65256658671cd7078435bd1285ac16c7?r=0&o=7&pid=1.7&rm=3&rurl=https%3a%2f%2fuser-images.githubusercontent.com%2f69011963%2f137184767-79a13ec7-1bb3-4341-a6da-3a149c9c159a.gif&ehk=Nu1FIfd5q7QcNVSJraaTA4e%2bozQpENkerWBfqirmzas%3d>
 - 🔭 I’m currently working on [email verification](https://rajeshcapestone5.pythonanywhere.com/)
 
 - 🌱 I’m currently learning **python,django**
